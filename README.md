@@ -1,0 +1,40 @@
+# TFLCity
+
+Mundo virtual híbrido de TFLives: videojuego social público y entorno profesional para TFL Studio.
+
+**Estado:** planificación y definición de producto. No hay implementación de producción aprobada.
+
+## Documentación de producto
+
+La documentación versionada de este repositorio es el registro de decisiones del proyecto. Cada capítulo distingue decisiones confirmadas, propuestas y preguntas abiertas. Los prototipos son referencias, no especificaciones vinculantes.
+
+| Capítulo | Tema | Estado |
+|---|---|---|
+| 01 | [Identidad y visión](docs/product/01-identidad-y-vision.md) | Visión acordada; modelo inicial del mundo pendiente |
+| 02 | Usuarios y cuentas | En definición |
+| 03 | Mundo virtual y gobernanza | Pendiente |
+| 04 | Gameplay e interacciones | Pendiente |
+| 05 | Avatares y Teffis | Pendiente |
+| 06 | Organización empresarial | Pendiente |
+| 07 | Productividad | Pendiente |
+| 08 | Sistemas sociales | Pendiente |
+| 09 | Viviendas | Pendiente |
+| 10 | Economía | Pendiente |
+| 11 | Progresión | Pendiente |
+| 12 | Exploración, territorios y estrategia | Pendiente |
+| 13 | Inteligencia artificial | Pendiente |
+| 14 | Dirección artística | Pendiente |
+| 15 | Administración y seguridad | Pendiente |
+| 16 | Arquitectura técnica | Pendiente |
+| 17 | Modelo de negocio | Pendiente |
+| 18 | Desarrollo y lanzamiento | Pendiente |
+
+## Convenciones
+
+- **Confirmado:** decisión explícita del responsable del producto.
+- **Propuesta:** alternativa o recomendación pendiente de validación.
+- **Pendiente:** asunto por resolver; no implica compromiso de implementación.
+- Las decisiones nuevas o revisadas deben quedar documentadas en el capítulo correspondiente mediante commits descriptivos.
+- No se fijarán tecnologías, licencias, monetización ni alcance de lanzamiento hasta abordar sus capítulos.
+
+Nombre del producto: **TFLCity**. Nombre del repositorio: **TFLivesCity**. Organización y sede interna: **TFL Studio**.

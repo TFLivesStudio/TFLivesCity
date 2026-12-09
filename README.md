@@ -13,8 +13,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 01 | [Identidad y visión](docs/product/01-identidad-y-vision.md) | Visión acordada; mundo inicial confirmado en capítulo 03 |
 | 02 | [Usuarios y cuentas](docs/product/02-usuarios-y-cuentas.md) | Decisiones acordadas; detalles técnicos pendientes |
 | 03 | [Mundo virtual y gobernanza](docs/product/03-mundo-virtual-y-gobernanza.md) | Decisiones acordadas; detalles operativos pendientes |
-| 04 | Gameplay e interacciones | En definición |
-| 05 | Avatares y Teffis | Pendiente |
+| 04 | [Gameplay e interacciones](docs/product/04-gameplay-e-interacciones.md) | Decisiones acordadas; balance y reglas pendientes |
+| 05 | Avatares y Teffis | En definición |
 | 06 | Organización empresarial | Pendiente |
 | 07 | Productividad | Pendiente |
 | 08 | Sistemas sociales | Pendiente |

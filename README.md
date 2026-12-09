@@ -11,8 +11,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | Capítulo | Tema | Estado |
 |---|---|---|
 | 01 | [Identidad y visión](docs/product/01-identidad-y-vision.md) | Visión acordada; modelo inicial del mundo pendiente |
-| 02 | Usuarios y cuentas | En definición |
-| 03 | Mundo virtual y gobernanza | Pendiente |
+| 02 | [Usuarios y cuentas](docs/product/02-usuarios-y-cuentas.md) | Decisiones acordadas; detalles técnicos pendientes |
+| 03 | Mundo virtual y gobernanza | En definición |
 | 04 | Gameplay e interacciones | Pendiente |
 | 05 | Avatares y Teffis | Pendiente |
 | 06 | Organización empresarial | Pendiente |

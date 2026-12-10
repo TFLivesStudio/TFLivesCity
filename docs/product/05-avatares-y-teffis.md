@@ -1,6 +1,6 @@
 # 05 — Avatares y Teffis
 
-Fecha: 2026-12-10. Estado: decisiones principales acordadas; mascotas pendientes de confirmación y detalles de implementación pendientes.
+Fecha: 2026-12-10. Estado: decisiones de producto acordadas; detalles de implementación pendientes.
 
 ## Decisiones confirmadas
 
@@ -17,6 +17,7 @@ Fecha: 2026-12-10. Estado: decisiones principales acordadas; mascotas pendientes
 | AVT-009 | Conjuntos de vestimenta (D): guardado manual y reglas automáticas configurables por el usuario. |
 | AVT-010 | Vestimenta y equipamiento (E): cosméticos y efectos ambientales, profesionales, de protección, combate y exploración; apariencia separada del equipamiento funcional. |
 | AVT-011 | Las 15 categorías de información del perfil ciudadano están aprobadas. Los controles específicos de visibilidad y privacidad quedan por definir. La afiliación profesional es opcional. |
+| AVT-012 | Las 12 categorías de mascotas y compañeros propuestas están aprobadas, según confirmación posterior del usuario. |
 | AVT-013 | Un Teffi principal por cuenta con múltiples apariencias guardadas (C); identidad y progresión persistentes. |
 | AVT-014 | Cosméticos comunes, diferentes rarezas, exclusivos de eventos/temporadas/logros y coleccionables de edición limitada intercambiables (E). |
 
@@ -36,11 +37,9 @@ Caminar y correr; saltar; sentarse y levantarse; tumbarse y dormir; bailar; salu
 
 Nombre visible y avatar; biografía personal; nivel general; profesiones destacadas; logros y títulos; fecha de incorporación; lista de amigos; galería de fotografías; colecciones; viviendas visitables; negocios propios; clan o comunidad; estado de actividad; afiliación profesional opcional; insignias especiales.
 
-## AVT-012 — Mascotas y compañeros (pendiente)
+## Mascotas y compañeros (12)
 
-La respuesta a la pregunta 5.12 repite literalmente la selección del perfil público de 5.11; no constituye una selección válida del catálogo de mascotas. No se presume su aprobación completa. El capítulo 04 ya aprobó la interacción con animales y mascotas.
-
-Propuesta pendiente de confirmar (12 categorías): mascotas domésticas; animales exóticos; criaturas fantásticas; robots compañeros; personalización de mascotas; adopción y crianza; entrenamiento; necesidades y cuidados; habilidades especiales; compañeros de exploración; mascotas que acompañan al jugador; espacios y accesorios para mascotas.
+Catálogo completo confirmado el 2026-12-10: mascotas domésticas; animales exóticos; criaturas fantásticas; robots compañeros; personalización de mascotas; adopción y crianza; entrenamiento; necesidades y cuidados; habilidades especiales; compañeros de exploración; mascotas que acompañan al jugador; espacios y accesorios para mascotas.
 
 ## Propuestas de diseño pendientes de validación
 
@@ -54,7 +53,7 @@ Propuesta pendiente de confirmar (12 categorías): mascotas domésticas; animale
 
 ## Pendientes
 
-- Confirmar el catálogo de mascotas y compañeros.
+- Definir especies, adopción, cuidados, entrenamiento, progresión, comportamiento offline y balance de habilidades de mascotas y compañeros.
 - Dirección artística, resolución de texturas, proporciones exactas, representación 2D/3D, rigging y presupuesto de rendimiento (capítulos 14 y 16).
 - Límites de altura/complexión, compatibilidad de prendas, colisiones, editor de diseños y emotes, accesibilidad y animaciones de interacción consensuada.
 - Límites y reglas de inventario, equipamiento, almacenamiento, conjuntos automáticos, rarezas, comercio y recompensas.

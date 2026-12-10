@@ -34,6 +34,7 @@ La documentación versionada de este repositorio es el registro de decisiones de
 - [AGENTS.md](AGENTS.md): instrucciones comunes obligatorias para humanos y agentes.
 - [CLAUDE.md](CLAUDE.md) y [GEMINI.md](GEMINI.md): entradas de contexto que referencian las mismas instrucciones.
 - [Protocolo multiagente](docs/development/collaboration.md): tareas, ramas, alcance de escritura, contratos, revisión y handoff.
+- [Control de cambios y solicitudes peligrosas](docs/development/change-control.md): política obligatoria de bloqueo, alternativas seguras y aprobación verificable.
 - [Puerta de preparación](docs/development/readiness.md): lista de entregables y condiciones antes de autorizar código.
 - [Plantilla de tarea](.github/ISSUE_TEMPLATE/development-task.md) y [plantilla de PR](.github/pull_request_template.md).
 

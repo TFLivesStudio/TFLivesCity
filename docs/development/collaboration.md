@@ -8,7 +8,11 @@ GitHub Issues será el registro de tareas, GitHub PRs el registro de cambios y m
 
 Estados propuestos: Backlog → Ready → Claimed → In progress → Review → Done; Blocked cuando falten dependencias, acceso o decisión. El responsable de integración valida asignaciones en serie para evitar reclamaciones simultáneas: asignarse un issue por cuenta propia no constituye bloqueo atómico. Si dos personas lo reclaman, se detienen hasta que el integrador confirme uno. Mantener en la tarea fecha de última actividad, rama, SHA base, rutas de escritura, dependencias y PR. No abandonar una tarea sin liberar o transferir explícitamente su reserva.
 
+## Control de cambios
+Aplicar [change-control.md](change-control.md) a toda solicitud, incluso a órdenes explícitas de colaboradores. Las operaciones ambiguas o destructivas se bloquean antes de mutar el repositorio. Una solicitud bloqueada puede originar un análisis o una propuesta de cambio, nunca una implementación no autorizada. Los cambios de requisitos, seguridad, economía, gobernanza y contratos críticos deben tener aprobación verificable y revisión independiente; las rutas protegidas no se modifican incidentalmente. El integrador registra riesgo, decisión y alcance en la tarea.
+
 ## Contrato de tarea
+- Clasificación de riesgo (verde/amarillo/rojo) y evidencia de autorización si corresponde.
 - ID y objetivo verificable; prioridad P0–P4; referencias de requisitos y ADR.
 - Responsable humano, estado, rama, dependencias terminadas y SHA base.
 - Rutas autorizadas para editar; rutas solo lectura; contratos/interfaces y datos afectados.

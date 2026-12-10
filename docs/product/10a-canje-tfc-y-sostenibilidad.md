@@ -1,12 +1,12 @@
 # 10A — Canje de TFC y sostenibilidad
 
-Fecha: 2026-12-10. Estado: diseño preliminar delegado; NO habilitado, sin tasa prometida ni aprobación jurídica.
+Fecha: 2026-12-10. Estado: modelo de diseño aprobado por el responsable del producto el 2026-12-10; NO habilitado, sin tasa prometida ni aprobación jurídica.
 
 ## Objetivo confirmado
 
 Permitir que ciudadanos obtengan TFL Coins mediante actividades del juego y soliciten el retiro de ganancias elegibles en USD reales. Conservar la economía de juego gratuita, sin compra directa de TFC ni ventajas competitivas de pago. El alcance exacto, la tasa y los mínimos son decisiones delegadas aún no validadas. El diseño no presupone que todos los TFC en circulación sean canjeables.
 
-## Diseño recomendado
+## Diseño aprobado, sujeto a validación previa a la activación
 
 - Un TFC universal para el comercio interno; distinguir en el libro mayor el saldo disponible para jugar y el importe elegible para canje, como atributos contables, no una segunda moneda comercial. El derecho de canje es personal, no libremente transferible. No puede duplicarse ni aparecer por transferencia ordinaria, préstamo, regalo, interés, subsidio, venta simulada, recompensa inicial, actividad ilícita o bot.
 - Las actividades elegibles serán explícitamente anunciadas y prefinanciadas: encargos creativos, bienes y servicios de utilidad verificable, contratos de producción, contribuciones autorizadas y otras actividades de mérito que superen revisión. No toda venta entre jugadores genera elegibilidad: deberá corresponder a un programa financiado, con contraparte independiente, entrega comprobable y límites. El usuario puede gastar sus TFC normalmente; al gastar saldo elegible se reduce la capacidad de canje correspondiente, sin crear nuevos derechos al receptor. No sumar saldo canjeable al saldo total.

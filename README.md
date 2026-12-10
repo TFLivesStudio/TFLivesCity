@@ -2,7 +2,7 @@
 
 Mundo virtual híbrido de TFLives: videojuego social público y entorno profesional para TFL Studio.
 
-**Estado:** planificación y definición de producto. No hay implementación de producción aprobada.
+**Estado:** 18/18 capítulos de producto aprobados. Preparación técnica y documental en curso (NO READY). No se autoriza todavía implementación funcional ni despliegues.
 
 ## Documentación de producto
 
@@ -27,7 +27,19 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 15 | [Administración y seguridad](docs/product/15-administracion-y-seguridad.md) | Decisiones acordadas; implementación y revisión jurídica pendientes |
 | 16 | [Arquitectura técnica](docs/product/16-arquitectura-tecnica.md) | 27/27 decisiones confirmadas; arquitectura candidata pendiente de validación |
 | 17 | [Modelo de negocio](docs/product/17-modelo-de-negocio.md) | 25/25 decisiones confirmadas; precios, condiciones y viabilidad pendientes |
-| 18 | Desarrollo y lanzamiento | En definición |
+| 18 | [Desarrollo y lanzamiento](docs/product/18-desarrollo-y-lanzamiento.md) | Decisiones acordadas; preparación técnica y coordinación multiagente pendientes de completar |
+
+## Desarrollo colaborativo
+
+- [AGENTS.md](AGENTS.md): instrucciones comunes obligatorias para humanos y agentes.
+- [CLAUDE.md](CLAUDE.md) y [GEMINI.md](GEMINI.md): entradas de contexto que referencian las mismas instrucciones.
+- [Protocolo multiagente](docs/development/collaboration.md): tareas, ramas, alcance de escritura, contratos, revisión y handoff.
+- [Puerta de preparación](docs/development/readiness.md): lista de entregables y condiciones antes de autorizar código.
+- [Plantilla de tarea](.github/ISSUE_TEMPLATE/development-task.md) y [plantilla de PR](.github/pull_request_template.md).
+
+Versionado público por año: YY.N; correcciones y canales según capítulo 18. El código principal es propietario; no publicar componentes sin autorización y revisión de licencias.
+
+**Antes de editar:** leer AGENTS.md y coordinar una tarea asignada. Las reglas documentales no sustituyen protección de ramas ni CI; estos controles siguen pendientes de configuración y verificación.
 
 ## Convenciones
 
@@ -35,6 +47,6 @@ La documentación versionada de este repositorio es el registro de decisiones de
 - **Propuesta:** alternativa o recomendación pendiente de validación.
 - **Pendiente:** asunto por resolver; no implica compromiso de implementación.
 - Las decisiones nuevas o revisadas deben quedar documentadas en el capítulo correspondiente mediante commits descriptivos.
-- No se fijarán tecnologías, licencias, monetización ni alcance de lanzamiento hasta abordar sus capítulos.
+- Las decisiones de tecnología, licencia, monetización y alcance se rigen por los capítulos aprobados; sus detalles y validaciones pendientes se gestionan mediante especificaciones y ADRs.
 
 Nombre del producto: **TFLCity**. Nombre del repositorio: **TFLivesCity**. Organización y sede interna: **TFL Studio**.

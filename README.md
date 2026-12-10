@@ -22,8 +22,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 10 | [Economía](docs/product/10-economia.md) · [Anexo de canje TFC](docs/product/10a-canje-tfc-y-sostenibilidad.md) | 26/26 decisiones acordadas; modelo de canje aprobado, activación condicionada |
 | 11 | [Progresión](docs/product/11-progresion.md) | Decisiones acordadas; balance e implementación pendientes |
 | 12 | [Exploración, territorios y estrategia](docs/product/12-exploracion-territorios-y-estrategia.md) | Decisiones acordadas; balance y arquitectura pendientes |
-| 13 | Inteligencia artificial | En definición |
-| 14 | Dirección artística | Pendiente |
+| 13 | [Inteligencia artificial](docs/product/13-inteligencia-artificial.md) | Decisiones acordadas; modelos, arquitectura y costes pendientes |
+| 14 | Dirección artística | En definición |
 | 15 | Administración y seguridad | Pendiente |
 | 16 | Arquitectura técnica | Pendiente |
 | 17 | Modelo de negocio | Pendiente |

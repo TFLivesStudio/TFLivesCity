@@ -23,8 +23,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 11 | [Progresión](docs/product/11-progresion.md) | Decisiones acordadas; balance e implementación pendientes |
 | 12 | [Exploración, territorios y estrategia](docs/product/12-exploracion-territorios-y-estrategia.md) | Decisiones acordadas; balance y arquitectura pendientes |
 | 13 | [Inteligencia artificial](docs/product/13-inteligencia-artificial.md) | Decisiones acordadas; modelos, arquitectura y costes pendientes |
-| 14 | Dirección artística | En definición |
-| 15 | Administración y seguridad | Pendiente |
+| 14 | [Dirección artística](docs/product/14-direccion-artistica.md) | Decisiones acordadas; Art Bible y recursos pendientes |
+| 15 | Administración y seguridad | En definición |
 | 16 | Arquitectura técnica | Pendiente |
 | 17 | Modelo de negocio | Pendiente |
 | 18 | Desarrollo y lanzamiento | Pendiente |

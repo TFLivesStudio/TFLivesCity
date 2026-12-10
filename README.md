@@ -26,7 +26,7 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 14 | [Dirección artística](docs/product/14-direccion-artistica.md) | Decisiones acordadas; Art Bible y recursos pendientes |
 | 15 | [Administración y seguridad](docs/product/15-administracion-y-seguridad.md) | Decisiones acordadas; implementación y revisión jurídica pendientes |
 | 16 | [Arquitectura técnica](docs/product/16-arquitectura-tecnica.md) | 26/27 decisiones confirmadas; TEC-026 pendiente; arquitectura candidata |
-| 17 | Modelo de negocio | En definición |
+| 17 | [Modelo de negocio](docs/product/17-modelo-de-negocio.md) | En definición: 8/25 apartados confirmados; moneda oficial única y medios de pago privados |
 | 18 | Desarrollo y lanzamiento | Pendiente |
 
 ## Convenciones

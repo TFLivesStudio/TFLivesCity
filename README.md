@@ -19,7 +19,7 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 07 | [Productividad](docs/product/07-productividad.md) | Decisiones acordadas; integraciones y arquitectura pendientes |
 | 08 | [Sistemas sociales](docs/product/08-sistemas-sociales.md) | Decisiones acordadas; convivencia e implementación pendientes |
 | 09 | [Viviendas, propiedades y construcción](docs/product/09-viviendas-propiedades-y-construccion.md) | Decisiones acordadas; balance y arquitectura pendientes |
-| 10 | Economía | En definición |
+| 10 | [Economía](docs/product/10-economia.md) | En definición: 19/26 apartados confirmados |
 | 11 | Progresión | Pendiente |
 | 12 | Exploración, territorios y estrategia | Pendiente |
 | 13 | Inteligencia artificial | Pendiente |

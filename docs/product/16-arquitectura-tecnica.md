@@ -1,6 +1,6 @@
 # 16 — Arquitectura técnica
 
-Fecha: 2026-12-10. Estado: 26/27 apartados confirmados; TEC-026 pendiente de confirmación explícita. Arquitectura candidata aprobada, no implementación validada.
+Fecha: 2026-12-10. Estado: 27/27 apartados confirmados; TEC-026 ratificado mediante aprobación general de recomendaciones pendientes del capítulo 17. Arquitectura candidata aprobada, no implementación validada.
 
 ## Decisiones
 
@@ -31,7 +31,7 @@ Fecha: 2026-12-10. Estado: 26/27 apartados confirmados; TEC-026 pendiente de con
 | TEC-023 | Confirmado | Observabilidad progresiva: OpenTelemetry, Prometheus, Grafana, Loki, Pino y Sentry o alternativa equivalente. |
 | TEC-024 | Confirmado | 20 optimizaciones aprobadas; objetivos de rendimiento como hipótesis sujetas a pruebas. |
 | TEC-025 | Confirmado | D: web principal, PWA cuando viable, aplicaciones futuras reutilizando cliente y SDK; evaluar Tauri y Capacitor u otras alternativas. |
-| TEC-026 | Pendiente | APIs y extensibilidad: recomendación D, REST/OpenAPI, WebSockets, webhooks, MCP, SDK TypeScript y extensiones autorizadas, versionadas y con contratos compartidos. PRD-019 ya confirma la capacidad de API/SDK/extensiones a nivel de producto; la selección técnica específica sigue pendiente. |
+| TEC-026 | Confirmado | D: REST/OpenAPI, WebSockets, webhooks, MCP, SDK TypeScript y extensiones autorizadas, versionadas y con contratos compartidos. Ratificado mediante aprobación general de recomendaciones pendientes. |
 | TEC-027 | Confirmado | 20 principios de desarrollo aprobados. La respuesta numerada 26 contiene explícitamente la selección completa de 16.27; no se interpreta como respuesta a TEC-026. |
 
 ## Arquitectura lógica aprobada
@@ -88,6 +88,6 @@ Estas referencias orientan las decisiones; no acreditan compatibilidad entre ver
 
 ## Pendientes
 
-Confirmar TEC-026; ADRs, versiones y licencias concretas, prototipos comparativos, contratos de red, modelo de datos, pruebas de carga y seguridad, objetivos SLO/RPO/RTO, coste de infraestructura, dimensionamiento, Art Bible, y alcance de lanzamiento. No hay implementación ni benchmarks ejecutados en este capítulo.
+ADRs, versiones y licencias concretas, prototipos comparativos, contratos de red, modelo de datos, pruebas de carga y seguridad, objetivos SLO/RPO/RTO, coste de infraestructura, dimensionamiento, Art Bible, y alcance de lanzamiento. No hay implementación ni benchmarks ejecutados en este capítulo.
 
 Siguiente capítulo: 17 — Modelo de negocio.

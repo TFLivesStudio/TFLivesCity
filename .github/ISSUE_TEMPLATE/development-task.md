@@ -18,6 +18,12 @@ Estado (Backlog / Ready / Claimed / In progress / Review / Blocked / Done):
 Última actualización:
 Dependencias / issues bloqueantes:
 
+## Control de cambios
+Clasificación de riesgo (verde / amarillo / rojo):
+Capacidades y requisitos que deben conservarse:
+Aprobación verificable requerida (enlace, responsable y alcance):
+Alternativas consideradas si hay cambio destructivo:
+
 ## Alcance
 Rutas autorizadas para escritura:
 Rutas de solo lectura / contratos compartidos:

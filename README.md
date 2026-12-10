@@ -16,8 +16,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 04 | [Gameplay e interacciones](docs/product/04-gameplay-e-interacciones.md) | Decisiones acordadas; balance y reglas pendientes |
 | 05 | [Avatares y Teffis](docs/product/05-avatares-y-teffis.md) | Decisiones acordadas; detalles de implementación pendientes |
 | 06 | [Organización empresarial](docs/product/06-organizacion-empresarial.md) | Decisiones acordadas; detalles operativos pendientes |
-| 07 | Productividad | En definición |
-| 08 | Sistemas sociales | Pendiente |
+| 07 | [Productividad](docs/product/07-productividad.md) | Decisiones acordadas; integraciones y arquitectura pendientes |
+| 08 | Sistemas sociales | En definición |
 | 09 | Viviendas | Pendiente |
 | 10 | Economía | Pendiente |
 | 11 | Progresión | Pendiente |

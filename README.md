@@ -25,8 +25,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 13 | [Inteligencia artificial](docs/product/13-inteligencia-artificial.md) | Decisiones acordadas; modelos, arquitectura y costes pendientes |
 | 14 | [Dirección artística](docs/product/14-direccion-artistica.md) | Decisiones acordadas; Art Bible y recursos pendientes |
 | 15 | [Administración y seguridad](docs/product/15-administracion-y-seguridad.md) | Decisiones acordadas; implementación y revisión jurídica pendientes |
-| 16 | Arquitectura técnica | En definición |
-| 17 | Modelo de negocio | Pendiente |
+| 16 | [Arquitectura técnica](docs/product/16-arquitectura-tecnica.md) | 26/27 decisiones confirmadas; TEC-026 pendiente; arquitectura candidata |
+| 17 | Modelo de negocio | En definición |
 | 18 | Desarrollo y lanzamiento | Pendiente |
 
 ## Convenciones

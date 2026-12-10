@@ -17,8 +17,8 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 05 | [Avatares y Teffis](docs/product/05-avatares-y-teffis.md) | Decisiones acordadas; detalles de implementación pendientes |
 | 06 | [Organización empresarial](docs/product/06-organizacion-empresarial.md) | Decisiones acordadas; detalles operativos pendientes |
 | 07 | [Productividad](docs/product/07-productividad.md) | Decisiones acordadas; integraciones y arquitectura pendientes |
-| 08 | Sistemas sociales | En definición |
-| 09 | Viviendas | Pendiente |
+| 08 | [Sistemas sociales](docs/product/08-sistemas-sociales.md) | Decisiones acordadas; convivencia e implementación pendientes |
+| 09 | Viviendas, propiedades y construcción | En definición |
 | 10 | Economía | Pendiente |
 | 11 | Progresión | Pendiente |
 | 12 | Exploración, territorios y estrategia | Pendiente |

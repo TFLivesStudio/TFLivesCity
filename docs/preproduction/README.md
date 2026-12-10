@@ -16,6 +16,10 @@ Estado: paquete documental candidato, pendiente de revisión humana independient
 | Pruebas, infraestructura, GitHub y agentes | [verification.md](verification.md) |
 | Roadmap y 31 tareas candidatas | [roadmap-backlog.md](roadmap-backlog.md) |
 | Prompt común, handoff y coordinación | [agent-start.md](agent-start.md) |
+| Configuración GitHub paso a paso | [github-setup.md](github-setup.md) |
+| Revisión independiente y puertas de autorización | [review-and-gates.md](review-and-gates.md) |
+| 14 casos de validación multiagente | [agent-validation-cases.md](agent-validation-cases.md) |
+| 38 criterios Alpha vinculados a tareas y pruebas | [alpha-delivery.md](alpha-delivery.md) |
 
 ## Estado frente a DEV-020
 Los 21 entregables tienen ubicación propuesta en los documentos anteriores y AGENTS.md; esto no equivale a 21 especificaciones finales aprobadas. La matriz conserva decisiones por ID, no cada subcapacidad como fila. Falta revisión humana, concreción de parámetros, ADRs finales, material visual y contratos ejecutables, pruebas reales y responsables. Ver auditoría y readiness. No hay versiones de librerías bloqueadas ni implementación.

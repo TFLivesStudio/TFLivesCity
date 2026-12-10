@@ -19,10 +19,10 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 07 | [Productividad](docs/product/07-productividad.md) | Decisiones acordadas; integraciones y arquitectura pendientes |
 | 08 | [Sistemas sociales](docs/product/08-sistemas-sociales.md) | Decisiones acordadas; convivencia e implementación pendientes |
 | 09 | [Viviendas, propiedades y construcción](docs/product/09-viviendas-propiedades-y-construccion.md) | Decisiones acordadas; balance y arquitectura pendientes |
-| 10 | [Economía](docs/product/10-economia.md) | En definición: 19/26 apartados confirmados |
-| 11 | Progresión | Pendiente |
-| 12 | Exploración, territorios y estrategia | Pendiente |
-| 13 | Inteligencia artificial | Pendiente |
+| 10 | [Economía](docs/product/10-economia.md) · [Anexo de canje TFC](docs/product/10a-canje-tfc-y-sostenibilidad.md) | 26/26 decisiones acordadas; modelo de canje aprobado, activación condicionada |
+| 11 | [Progresión](docs/product/11-progresion.md) | Decisiones acordadas; balance e implementación pendientes |
+| 12 | [Exploración, territorios y estrategia](docs/product/12-exploracion-territorios-y-estrategia.md) | Decisiones acordadas; balance y arquitectura pendientes |
+| 13 | Inteligencia artificial | En definición |
 | 14 | Dirección artística | Pendiente |
 | 15 | Administración y seguridad | Pendiente |
 | 16 | Arquitectura técnica | Pendiente |

@@ -1,0 +1,12 @@
+# Responsables de revisión confirmados por el responsable del producto.
+# Ambos tienen acceso Admin verificado. No equivale a enforcement en GitHub Free privado.
+# Cualquiera de los dos puede ser solicitado; la revisión debe ser independiente del autor.
+* @jonathanthxd @cebas-tfls
+
+# Gobernanza y contratos protegidos por procedimiento de control de cambios.
+/AGENTS.md @jonathanthxd @cebas-tfls
+/CLAUDE.md @jonathanthxd @cebas-tfls
+/GEMINI.md @jonathanthxd @cebas-tfls
+/docs/product/ @jonathanthxd @cebas-tfls
+/docs/development/ @jonathanthxd @cebas-tfls
+/.github/ @jonathanthxd @cebas-tfls

@@ -29,6 +29,10 @@ La documentación versionada de este repositorio es el registro de decisiones de
 | 17 | [Modelo de negocio](docs/product/17-modelo-de-negocio.md) | 25/25 decisiones confirmadas; precios, condiciones y viabilidad pendientes |
 | 18 | [Desarrollo y lanzamiento](docs/product/18-desarrollo-y-lanzamiento.md) | Decisiones acordadas; preparación técnica y coordinación multiagente pendientes de completar |
 
+## Preproducción técnica
+
+[Paquete documental de preproducción](docs/preproduction/README.md): auditoría, trazabilidad, arquitectura, contratos, Art Bible, seguridad, aceptación y backlog. Propuesta pendiente de revisión; no autoriza implementación.
+
 ## Desarrollo colaborativo
 
 - [AGENTS.md](AGENTS.md): instrucciones comunes obligatorias para humanos y agentes.

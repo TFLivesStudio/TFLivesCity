@@ -14,7 +14,7 @@ Estado: propuesta complementaria a acceptance.md; no resultados de pruebas. Cada
 | A-G08 | SOC-002/005/018; SEC-007 | P020 | Chat autorizado; mensaje adulto desconocido a menor rechazado; bloqueo y reporte |
 | A-G09 | SOC-004/005 | P020 | Solicitar, aceptar y revocar; repetir invitación tras bloqueo no entrega |
 | A-G10 | GAME-004; SEC-012 | P014 | Dos clientes disputan silla; una ocupación; interacción distante rechazada |
-| A-G11 | HOU-002/003/012 | P017 | Reclamo concurrente idempotente; sin superposición ni edición ajena |
+| A-G11 | HOU-002/003/012 | P017 | Primera parcela pequeña gratuita: elección entre construir libremente y usar diseño básico; reclamo concurrente idempotente, sin superposición ni edición ajena |
 | A-G12 | HOU-004/006/007 | P018 | Colocar pieza consume material una vez; fallo y versión obsoleta no consumen |
 | A-G13 | HOU-009/013 | P018 | Mover/rotar/retirar, reconectar y comprobar inventario/revisión |
 | A-G14 | AVT-008; ECO-026 | P016 | Mover stacks concurrentes, rechazo cantidad negativa, conciliación |

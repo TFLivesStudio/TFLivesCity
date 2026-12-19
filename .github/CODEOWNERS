@@ -1,5 +1,5 @@
 # Responsables de revisión confirmados por el responsable del producto.
-# Ambos tienen acceso Admin verificado. No equivale a enforcement en GitHub Free privado.
+# Ambos tienen acceso Admin verificado. Ruleset de main activo en repositorio público; revisión específica de CODEOWNERS pendiente hasta integrar y verificar este archivo.
 # Cualquiera de los dos puede ser solicitado; la revisión debe ser independiente del autor.
 * @jonathanthxd @cebas-tfls
 

@@ -22,7 +22,7 @@ Guía operativa candidata de issue #7; se subordina a AGENTS.md, change-control,
 
 ## Si dos personas abren ChatGPT al mismo tiempo
 - Las IAs leen el tablero antes de proponer y otra vez justo antes de editar; los comentarios de solicitud no son bloqueos atómicos.
-- Jonathan, si se acepta que sea integrador, otorga las reservas en orden. Para su propia tarea, Cebas sigue siendo revisor independiente. Para una suplencia registrar quién integra y durante qué ventana, sin dos integradores simultáneos.
+- Jonathan coordina las reservas en orden; Cebas tiene autorización de revisión de preparación registrada en #5. Para su propia tarea, Cebas sigue siendo revisor independiente. Para una suplencia registrar quién integra y durante qué ventana, sin dos integradores simultáneos.
 - Trabajo en áreas distintas solo cuando no compartan archivos, contratos ni dependencia sin integrar. Si hay conflicto, detener y acordar alcance; no forzar push, reset, borrar ramas o resolver seleccionando unilateralmente una versión.
 - Si se termina el uso de ChatGPT: registrar handoff y conservar archivos/commits. Decidir si la reserva se conserva o libera; no reasignar por tiempo sin confirmación.
 - Ninguna IA usa credenciales admin de manera ordinaria. Tener admin humano no significa bypass de las reglas. Si GitHub no puede imponer revisión, reportar bloqueo G2 y respetar el flujo; no simular protección.
@@ -46,4 +46,4 @@ Reserva (conservar, liberar o transferir explícitamente):
 ## Revisión para no programadores
 Abre el PR enlazado, lee su resumen, Files changed y Checks; si no entiendes algo, copia al chat de tu cuenta: «Revisa este PR en modo lectura, compara contra los requisitos y los tests exigidos, enumera errores graves, explica qué cambia en lenguaje simple y dime si hay evidencia suficiente. No escribas, apruebes ni fusiones». Si no tienes evidencia de una prueba imprescindible, pide al autor que la ejecute. Tu valoración debe ser independiente; la IA es ayuda, no sustituto del criterio ni aprobación humana. Seguridad/economía/privacidad requieren revisión especializada si el equipo no puede verificarla.
 
-No introduzcas datos profesionales, contraseñas, credenciales o notas de conversaciones privadas en GitHub. Si el repositorio cambia a público conforme a la propuesta #6, recuerda que incluso issues y comentarios se verán por fuera del equipo. Las decisiones sensibles deben manejarse por un canal privado autorizado y registrar solamente evidencia publicable.
+No introduzcas datos profesionales, contraseñas, credenciales o notas de conversaciones privadas en GitHub. El repositorio ya es público por decisión de Jonathan (#6); incluso issues y comentarios son visibles externamente. La conciliación documental y auditoría aún requieren revisión. Las decisiones sensibles deben manejarse por un canal privado autorizado y registrar solamente evidencia publicable.

@@ -18,14 +18,14 @@ El mismo mensaje sirve aun si cierras ChatGPT, cambias de modelo o pierdes el ch
 
 - **Quien desarrolla:** solicita una tarea al integrador, confirma reserva, y la IA trabaja en su rama. No toca main ni módulos ajenos.
 - **Quien revisa:** abre el PR de su compañero, usa su IA en modo análisis sin editar, lee el resumen y observa las pruebas/capturas. Aprueba solo si entiende el resultado y no quedan bloqueos. Si no entiende, pide explicación. No basta con pulsar Approve por rutina.
-- **Integrador (persona):** confirma reservas y orden de integración; solo integra PR revisado por otra persona. Jonathan es el responsable de producto registrado; propuesta operativa: Jonathan coordina integración, Cebas puede sustituirlo con autorización registrada. Cada tarea tiene un humano responsable y un humano independiente que revisa; no hace falta separar el proyecto en dos copias personales.
+- **Integrador (persona):** confirma reservas y orden de integración; solo integra PR revisado por otra persona. Jonathan es el responsable de producto registrado; Jonathan coordina integración; Cebas revisa los PR de Jonathan y puede integrar preparación revisada conforme a la autorización registrada en #5, sin autoaprobación. Cada tarea tiene un humano responsable y un humano independiente que revisa; no hace falta separar el proyecto en dos copias personales.
 
 ## 4. Qué hacer ahora
 
 El producto tiene 18 capítulos aprobados, pero **NO READY**. Se puede preparar y revisar documentación, no programar todavía el producto.
 
-1. **Jonathan:** resolver [modalidad y revisión de publicación #6](https://github.com/TFLivesStudio/TFLivesCity/issues/6) y coordinar reservas; nada de hacer público el repo antes de comprobar material y aprobar el cambio de requisitos.
-2. **Cebas:** ayudar a revisar [PR #2](https://github.com/TFLivesStudio/TFLivesCity/pull/2) y [PR #4](https://github.com/TFLivesStudio/TFLivesCity/pull/4), con la IA en modo lectura. Revisar el alcance exacto y decidir personalmente; no aprobar automáticamente. PR #4 describe la alternativa privada anterior, no implica adoptarla.
+1. **Cebas:** empieza por la revisión independiente de [PR #2](https://github.com/TFLivesStudio/TFLivesCity/pull/2) y [PR #9](https://github.com/TFLivesStudio/TFLivesCity/pull/9), contrastando las correcciones con tus observaciones. Luego revisa #4 y el cambio #6 sobre visibilidad pública. No necesitas otra decisión de Jonathan para iniciar estas revisiones; decide personalmente y registra hallazgos, sin autoaprobación.
+2. **Jonathan:** coordina integración y responde solo a nuevos hallazgos bloqueantes. El repositorio ya es público por su decisión y rule set activo; el cambio documental #6 y auditoría de exposición siguen en revisión. No se añade licencia ni se autoriza código.
 3. Después, completar [pruebas de ambos agentes #8](https://github.com/TFLivesStudio/TFLivesCity/issues/8), cerrar bloqueos y registrar autorización G3. Solo entonces empezar P004 (estructura técnica inicial, no el juego entero).
 
 [Flujo detallado](docs/workspace/flujo.md) · [Cómo se mide el avance](docs/workspace/progreso.md) · [Panel #5](https://github.com/TFLivesStudio/TFLivesCity/issues/5).

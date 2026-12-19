@@ -23,8 +23,8 @@ F0 preparación → validación y bootstrap → Pre-Alpha (núcleo visual, ident
 | P014 | P1 | Movimiento, cámara, navegación, interacción mobiliario | P011,P012,P013 | game-engine/world actions |
 | P015 | P0 | Ledger TFC exacto, idempotencia y reconciliación, prueba de doble gasto | P006,P010 | packages/economy |
 | P016 | P0 | Inventario y contenedores, catálogo y transacciones | P006,P010,P015 contrato | inventory module |
-| P017 | P1 | Propiedad/parcela única, permisos y geometría | P006,P010,P013 | property module |
-| P018 | P1 | Construcción y decoración persistente, preview/revisión y materiales | P014,P016,P017 | building module + UI reservada |
+| P017 | P1 | Propiedad/parcela única gratuita inicial, elección libre/diseño básico, permisos y geometría | P006,P010,P013 | property module |
+| P018 | P1 | Construcción libre y diseño básico inicial (HOU-002), decoración persistente, preview/revisión y materiales | P014,P016,P017 | building module + UI reservada |
 | P019 | P1 | Comercio atómico TFC y objetos, expiración/cancelación | P015,P016,P010 | trade module |
 | P020 | P0 | Chat, amigos, bloqueos, reportes y protecciones edad | P009,P010 | social module |
 | P021 | P1 | NPCs básicos, Nori FAQ y ciclo día/noche | P013,P014,P010 | world NPC/environment |

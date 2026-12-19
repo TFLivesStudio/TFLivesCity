@@ -38,7 +38,7 @@ La documentación versionada de este repositorio es el registro de decisiones de
 - [Puerta de preparación](docs/development/readiness.md): lista de entregables y condiciones antes de autorizar código.
 - [Plantilla de tarea](.github/ISSUE_TEMPLATE/development-task.md) y [plantilla de PR](.github/pull_request_template.md).
 
-Versionado público por año: YY.N; correcciones y canales según capítulo 18. El código principal es propietario; no publicar componentes sin autorización y revisión de licencias.
+Versionado público por año: YY.N; correcciones y canales según capítulo 18. El repositorio principal es público; el código principal conserva su carácter propietario. No se añade licencia mediante la decisión de visibilidad. Mantener material sensible fuera del repositorio; cualquier licencia de componentes requiere autorización y revisión.
 
 **Antes de editar:** leer AGENTS.md y coordinar una tarea asignada. Las reglas documentales no sustituyen protección de ramas ni CI; estos controles siguen pendientes de configuración y verificación.
 

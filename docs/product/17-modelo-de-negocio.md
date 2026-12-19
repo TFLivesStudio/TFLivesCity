@@ -22,7 +22,7 @@ Fecha: 2026-12-10. Estado: 25/25 apartados confirmados; precios, condiciones com
 | BIZ-014 | D: publicidad integrada en espacios autorizados, patrocinios y eventos, sin interrupciones invasivas ni seguimiento publicitario de menores. Evitar publicidad manipulativa y de apuestas. |
 | BIZ-015 | Las 12 modalidades de colaboración enumeradas están aprobadas. |
 | BIZ-016 | D: temporadas con actividades gratuitas y colecciones cosméticas opcionales de pago, sin presión temporal para completar niveles. |
-| BIZ-017 | D: plataforma propietaria con SDK, documentación, herramientas y componentes seleccionados Open Source; licencias individuales pendientes. El repositorio principal sigue privado. |
+| BIZ-017 | D: plataforma propietaria con SDK, documentación, herramientas y componentes seleccionados Open Source; licencias individuales pendientes. El repositorio principal es público en GitHub por decisión expresa del responsable (#6). El código conserva su carácter propietario; no se añade licencia mediante este cambio. |
 | BIZ-018 | Las 12 medidas de propiedad intelectual enumeradas están aprobadas; términos contractuales pendientes de revisión. |
 | BIZ-019 | D: capa de pagos modular con proveedores autorizados, conciliación, adaptación regional y separación de compras y retiros. |
 | BIZ-020 | D: videojuego internacional, expansión comercial y financiera progresiva según jurisdicción. |
@@ -78,7 +78,7 @@ Sin Pay to Win; sin cajas aleatorias de pago; sin apuestas con dinero real; sin 
 - Mantener programa de retiro y mercado de creadores en dinero real deshabilitados hasta cumplir evaluación legal, contractual, fiscal, seguridad, verificación de edad e identidad, proveedor y financiación. No prometer ingresos por jugar; no ofrecer productos de inversión ni preventas de TFC. Las recompensas de azar y actividades ilícitas no son elegibles.
 - Propuesta: limitar monetización y publicidad a contenido apropiado para la edad, con protección de menores, precios explícitos, ausencia de patrones manipulativos, consentimiento y controles de gasto; definir políticas regionales antes de habilitar compras.
 - IA con límites de consumo, presupuesto, aislamiento por organización, credenciales protegidas, transparencia y funcionamiento básico sin IA externa. No pagar por acceso a información privilegiada o ganancias de juego.
-- Mantener repositorio principal privado; publicar únicamente componentes expresamente seleccionados y revisados por licencias, propiedad intelectual, secretos y seguridad. Derechos de creadores, licencias de uso, retirada de futuras ventas y derechos de compradores deben quedar en términos revisados jurídicamente.
+- Mantener información sensible y material no autorizado fuera del repositorio público; cualquier licencia Open Source de componentes seleccionados requiere decisión expresa y revisión de propiedad intelectual, secretos y seguridad. Derechos de creadores, licencias de uso, retirada de futuras ventas y derechos de compradores deben quedar en términos revisados jurídicamente.
 - Seguimiento de costes por servicio, presupuestos y previsión de flujo de caja; no confundir ingresos brutos con beneficio ni fondos reservados con fondos disponibles.
 - Continuidad: plan de reducción o cierre ordenado, exportaciones autorizadas, tratamiento de información profesional y personal, comunicación y resolución de obligaciones legítimas; no usar cierre para eludir obligaciones. Revisión por jurisdicción.
 

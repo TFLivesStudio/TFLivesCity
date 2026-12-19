@@ -17,7 +17,7 @@ Fecha: 2026-12-10. Estado: 22/22 apartados confirmados y requisitos adicionales 
 | DEV-009 | D: ramas cortas por tarea, Pull Requests, controles automatizados y protección de main. |
 | DEV-010 | 18 reglas de trabajo con agentes aprobadas. |
 | DEV-011 | 16 criterios de finalización aprobados. |
-| DEV-012 | D: transparencia mediante devlogs, novedades, pruebas privadas, encuestas y participación progresiva; código propietario e información sensible privados. |
+| DEV-012 | D: transparencia mediante devlogs, novedades, pruebas privadas, encuestas y participación progresiva; repositorio principal público por decisión expresa (#6), código de carácter propietario sin licencia nueva, información sensible privada. |
 | DEV-013 | 13 categorías de testers aprobadas. |
 | DEV-014 | D: separar entornos experimentales y persistentes; migraciones cuando viables, reinicios excepcionales previamente anunciados. Ningún saldo de prueba adquiere derechos de canje. |
 | DEV-015 | 10 reconocimientos fundacionales aprobados, exclusivamente simbólicos y cosméticos, sin ventaja económica ni acceso privilegiado a retiros. |

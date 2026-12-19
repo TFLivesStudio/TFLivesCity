@@ -16,7 +16,7 @@ Registrar hallazgos por archivo/ID, gravedad bloqueante o no, propuesta de resol
 
 ## Secuencia de puertas
 G0: producto y documentos existentes (18/18 aprobados, candidato PR #2).
-G1: documentación revisada e integrada con SHA; pendientes no bloqueantes documentados, especificaciones suficientes para P004 y tareas acotadas. No requiere benchmarks imposibles sin código.
+G1: documentación revisada e integrada con SHA; pendientes no bloqueantes documentados, especificaciones suficientes para P004 y tareas acotadas. No requiere benchmarks imposibles sin código. Antes de G1: responsables humanos de integración/revisión identificados (Jonathan/Cebas), asignación por tarea y registro de pendientes con responsable y condición de aceptación; preservar todo alcance aprobado, incluida HOU-002. Los contratos ejecutables y parámetros finales de rendimiento se validan en P005 y prototipos posteriores; Art Bible final y recursos se validan en tareas de arte antes de producción visual. No pueden darse por completados en G1. Si algún pendiente impide especificar P004 con seguridad, sigue siendo bloqueante.
 G2: roles/owners reales, main protegido y revisores independientes, prueba de agentes y coordinación en entorno desechable; evidencia registrada. Si falta plan, acceso o cumplimiento, NO READY.
 G3: autorización explícita del responsable de producto en issue con enlace a G1/G2 y SHA; readiness se actualiza por cambio revisado, sin modificar sus criterios. Solo permite P004 en rama propia. No autoriza otros módulos por inferencia, ni producción.
 G4: bootstrap validado por CI y review; reglas de checks activas; contratos P005 y prototipos posteriores por tareas autorizadas. No introducir funciones simuladas.

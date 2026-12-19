@@ -14,7 +14,7 @@ Estado: objetivos candidatos verificables, no resultados. Alcance exacto DEV-003
 | A-G08 | Chat | entrega a audiencia autorizada, límites, bloqueo, reporte y edad aplicados |
 | A-G09 | Amigos | solicitud/aceptación/revocación, no evasión de bloqueo |
 | A-G10 | Mobiliario | interacción validada por proximidad/permiso; estado coherente entre clientes |
-| A-G11 | Parcelas | reclamar una sola gratuita, no solapamiento, no editar ajena |
+| A-G11 | Parcelas | reclamar una sola parcela pequeña gratuita; elegir construcción libre o diseño básico; no solapamiento, no editar ajena |
 | A-G12 | Construcción | colocar/editar piezas autorizadas, transacción con inventario, rechazo sin consumo |
 | A-G13 | Decoración | cambios persisten, no duplicación ni pérdida por reconectar |
 | A-G14 | Inventario | contenedores y cantidades reales, no negativas, concurrente seguro |

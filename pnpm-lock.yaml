@@ -91,6 +91,28 @@ importers:
 
   packages/config: {}
 
+  packages/domain:
+    devDependencies:
+      '@tflcity/config':
+        specifier: workspace:*
+        version: link:../config
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/game-protocol:
+    dependencies:
+      '@tflcity/domain':
+        specifier: workspace:*
+        version: link:../domain
+    devDependencies:
+      '@tflcity/config':
+        specifier: workspace:*
+        version: link:../config
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
 packages:
 
   '@borewit/text-codec@0.2.3':

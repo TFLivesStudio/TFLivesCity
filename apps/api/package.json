@@ -1,0 +1,26 @@
+{
+  "name": "@tflcity/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm build && node scripts/dev.mjs",
+    "start": "node dist/main.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "lint": "eslint src test",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/health.test.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "12.7.3",
+    "@nestjs/core": "12.7.3",
+    "@nestjs/platform-fastify": "12.7.3",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "@tflcity/config": "workspace:*",
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}

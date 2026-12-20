@@ -1,0 +1,29 @@
+{
+  "name": "tflcity",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.24.0 <25",
+    "pnpm": "11.25.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "format": "prettier --write package.json pnpm-workspace.yaml turbo.json eslint.config.mjs .prettierrc.json .github/workflows/ci.yml scripts apps packages DEVELOPMENT.md",
+    "format:check": "prettier --check package.json pnpm-workspace.yaml turbo.json eslint.config.mjs .prettierrc.json .github/workflows/ci.yml scripts apps packages DEVELOPMENT.md",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm smoke"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "turbo": "2.11.17",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0"
+  }
+}

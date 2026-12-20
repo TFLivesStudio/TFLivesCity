@@ -1,0 +1,630 @@
+{
+  "id": "6913eece-71ae-4d03-bf82-74fd5b5a23bc",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "tflcity.accounts": {
+      "name": "accounts",
+      "schema": "tflcity",
+      "columns": {
+        "account_id": {
+          "name": "account_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "username_normalized": {
+          "name": "username_normalized",
+          "type": "varchar(128)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "display_name": {
+          "name": "display_name",
+          "type": "varchar(128)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "varchar(16)",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'pending'"
+        },
+        "age_band": {
+          "name": "age_band",
+          "type": "varchar(16)",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'unknown'"
+        },
+        "age_verified_at": {
+          "name": "age_verified_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "accounts_username_unique": {
+          "name": "accounts_username_unique",
+          "nullsNotDistinct": false,
+          "columns": ["username_normalized"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "accounts_username_normalized": {
+          "name": "accounts_username_normalized",
+          "value": "length(\"tflcity\".\"accounts\".\"username_normalized\") > 0 and \"tflcity\".\"accounts\".\"username_normalized\" = lower(\"tflcity\".\"accounts\".\"username_normalized\")"
+        },
+        "accounts_display_name_nonblank": {
+          "name": "accounts_display_name_nonblank",
+          "value": "length(btrim(\"tflcity\".\"accounts\".\"display_name\")) > 0"
+        },
+        "accounts_status_valid": {
+          "name": "accounts_status_valid",
+          "value": "\"tflcity\".\"accounts\".\"status\" in ('pending', 'active', 'suspended', 'closed')"
+        },
+        "accounts_age_band_valid": {
+          "name": "accounts_age_band_valid",
+          "value": "\"tflcity\".\"accounts\".\"age_band\" in ('unknown', '16-17', '18+')"
+        },
+        "accounts_age_evidence_consistent": {
+          "name": "accounts_age_evidence_consistent",
+          "value": "(\"tflcity\".\"accounts\".\"age_band\" = 'unknown') = (\"tflcity\".\"accounts\".\"age_verified_at\" is null)"
+        },
+        "accounts_active_requires_age_evidence": {
+          "name": "accounts_active_requires_age_evidence",
+          "value": "\"tflcity\".\"accounts\".\"status\" <> 'active' or \"tflcity\".\"accounts\".\"age_verified_at\" is not null"
+        },
+        "accounts_revision_valid": {
+          "name": "accounts_revision_valid",
+          "value": "\"tflcity\".\"accounts\".\"revision\" between 0 and 9007199254740991"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "tflcity.department_memberships": {
+      "name": "department_memberships",
+      "schema": "tflcity",
+      "columns": {
+        "organization_id": {
+          "name": "organization_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "account_id": {
+          "name": "account_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "department_id": {
+          "name": "department_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "is_primary": {
+          "name": "is_primary",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "department_memberships_one_primary": {
+          "name": "department_memberships_one_primary",
+          "columns": [
+            {
+              "expression": "organization_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "account_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "\"tflcity\".\"department_memberships\".\"is_primary\"",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "department_memberships_department_idx": {
+          "name": "department_memberships_department_idx",
+          "columns": [
+            {
+              "expression": "organization_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "department_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "department_memberships_member_fk": {
+          "name": "department_memberships_member_fk",
+          "tableFrom": "department_memberships",
+          "tableTo": "memberships",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["organization_id", "account_id"],
+          "columnsTo": ["organization_id", "account_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "department_memberships_department_fk": {
+          "name": "department_memberships_department_fk",
+          "tableFrom": "department_memberships",
+          "tableTo": "departments",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["organization_id", "department_id"],
+          "columnsTo": ["organization_id", "department_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "department_memberships_pk": {
+          "name": "department_memberships_pk",
+          "columns": ["organization_id", "account_id", "department_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "tflcity.departments": {
+      "name": "departments",
+      "schema": "tflcity",
+      "columns": {
+        "organization_id": {
+          "name": "organization_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "department_id": {
+          "name": "department_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "name": {
+          "name": "name",
+          "type": "varchar(160)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "revision": {
+          "name": "revision",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "departments_organization_id_organizations_organization_id_fk": {
+          "name": "departments_organization_id_organizations_organization_id_fk",
+          "tableFrom": "departments",
+          "tableTo": "organizations",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["organization_id"],
+          "columnsTo": ["organization_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "departments_pk": {
+          "name": "departments_pk",
+          "columns": ["organization_id", "department_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "departments_name_nonblank": {
+          "name": "departments_name_nonblank",
+          "value": "length(btrim(\"tflcity\".\"departments\".\"name\")) > 0"
+        },
+        "departments_revision_valid": {
+          "name": "departments_revision_valid",
+          "value": "\"tflcity\".\"departments\".\"revision\" between 0 and 9007199254740991"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "tflcity.memberships": {
+      "name": "memberships",
+      "schema": "tflcity",
+      "columns": {
+        "organization_id": {
+          "name": "organization_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "account_id": {
+          "name": "account_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "varchar(16)",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'pending'"
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "memberships_account_idx": {
+          "name": "memberships_account_idx",
+          "columns": [
+            {
+              "expression": "account_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "organization_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "memberships_organization_id_organizations_organization_id_fk": {
+          "name": "memberships_organization_id_organizations_organization_id_fk",
+          "tableFrom": "memberships",
+          "tableTo": "organizations",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["organization_id"],
+          "columnsTo": ["organization_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "memberships_account_id_accounts_account_id_fk": {
+          "name": "memberships_account_id_accounts_account_id_fk",
+          "tableFrom": "memberships",
+          "tableTo": "accounts",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["account_id"],
+          "columnsTo": ["account_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "memberships_pk": {
+          "name": "memberships_pk",
+          "columns": ["organization_id", "account_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "memberships_state_valid": {
+          "name": "memberships_state_valid",
+          "value": "\"tflcity\".\"memberships\".\"state\" in ('pending', 'active', 'revoked')"
+        },
+        "memberships_revocation_consistent": {
+          "name": "memberships_revocation_consistent",
+          "value": "(\"tflcity\".\"memberships\".\"state\" = 'revoked') = (\"tflcity\".\"memberships\".\"revoked_at\" is not null)"
+        },
+        "memberships_revision_valid": {
+          "name": "memberships_revision_valid",
+          "value": "\"tflcity\".\"memberships\".\"revision\" between 0 and 9007199254740991"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "tflcity.organizations": {
+      "name": "organizations",
+      "schema": "tflcity",
+      "columns": {
+        "organization_id": {
+          "name": "organization_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "name": {
+          "name": "name",
+          "type": "varchar(160)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "revision": {
+          "name": "revision",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "organizations_name_nonblank": {
+          "name": "organizations_name_nonblank",
+          "value": "length(btrim(\"tflcity\".\"organizations\".\"name\")) > 0"
+        },
+        "organizations_revision_valid": {
+          "name": "organizations_revision_valid",
+          "value": "\"tflcity\".\"organizations\".\"revision\" between 0 and 9007199254740991"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "tflcity.outbox": {
+      "name": "outbox",
+      "schema": "tflcity",
+      "columns": {
+        "event_id": {
+          "name": "event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "schema_version": {
+          "name": "schema_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "aggregate_id": {
+          "name": "aggregate_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "aggregate_version": {
+          "name": "aggregate_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "event_type": {
+          "name": "event_type",
+          "type": "varchar(128)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "scope_kind": {
+          "name": "scope_kind",
+          "type": "varchar(16)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "organization_id": {
+          "name": "organization_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "payload": {
+          "name": "payload",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "occurred_at": {
+          "name": "occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "published_at": {
+          "name": "published_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "outbox_pending_idx": {
+          "name": "outbox_pending_idx",
+          "columns": [
+            {
+              "expression": "occurred_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "event_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "where": "\"tflcity\".\"outbox\".\"published_at\" is null",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "outbox_organization_idx": {
+          "name": "outbox_organization_idx",
+          "columns": [
+            {
+              "expression": "organization_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "occurred_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "outbox_organization_id_organizations_organization_id_fk": {
+          "name": "outbox_organization_id_organizations_organization_id_fk",
+          "tableFrom": "outbox",
+          "tableTo": "organizations",
+          "schemaTo": "tflcity",
+          "columnsFrom": ["organization_id"],
+          "columnsTo": ["organization_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "outbox_schema_version_valid": {
+          "name": "outbox_schema_version_valid",
+          "value": "\"tflcity\".\"outbox\".\"schema_version\" > 0"
+        },
+        "outbox_aggregate_version_valid": {
+          "name": "outbox_aggregate_version_valid",
+          "value": "\"tflcity\".\"outbox\".\"aggregate_version\" between 0 and 9007199254740991"
+        },
+        "outbox_event_type_nonblank": {
+          "name": "outbox_event_type_nonblank",
+          "value": "length(btrim(\"tflcity\".\"outbox\".\"event_type\")) > 0"
+        },
+        "outbox_scope_valid": {
+          "name": "outbox_scope_valid",
+          "value": "(\"tflcity\".\"outbox\".\"scope_kind\" = 'world' and \"tflcity\".\"outbox\".\"organization_id\" is null) or (\"tflcity\".\"outbox\".\"scope_kind\" = 'organization' and \"tflcity\".\"outbox\".\"organization_id\" is not null)"
+        },
+        "outbox_professional_event_scoped": {
+          "name": "outbox_professional_event_scoped",
+          "value": "\"tflcity\".\"outbox\".\"event_type\" not in ('MembershipRevoked', 'TaskTransitioned') or \"tflcity\".\"outbox\".\"scope_kind\" = 'organization'"
+        },
+        "outbox_payload_object": {
+          "name": "outbox_payload_object",
+          "value": "jsonb_typeof(\"tflcity\".\"outbox\".\"payload\") = 'object'"
+        },
+        "outbox_publication_after_event": {
+          "name": "outbox_publication_after_event",
+          "value": "\"tflcity\".\"outbox\".\"published_at\" is null or \"tflcity\".\"outbox\".\"published_at\" >= \"tflcity\".\"outbox\".\"occurred_at\""
+        }
+      },
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {
+    "tflcity": "tflcity"
+  },
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

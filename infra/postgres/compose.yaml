@@ -1,0 +1,20 @@
+name: tflcity-local
+services:
+  postgres:
+    image: postgres:18.7-bookworm
+    environment:
+      POSTGRES_DB: tflcity_dev
+      POSTGRES_USER: tflcity_local
+      POSTGRES_PASSWORD: '${TFLCITY_LOCAL_DB_PASSWORD:?Set a unique local password}'
+    ports:
+      - '127.0.0.1:55432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'tflcity_local', '-d', 'tflcity_dev']
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    stop_grace_period: 30s
+volumes:
+  postgres_data:
